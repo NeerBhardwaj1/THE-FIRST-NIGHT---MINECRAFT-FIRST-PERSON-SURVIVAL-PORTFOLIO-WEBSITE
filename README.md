@@ -1,0 +1,2 @@
+# THE-FIRST-NIGHT---MINECRAFT-FIRST-PERSON-SURVIVAL-PORTFOLIO-WEBSITE
+🌲 The First Night: An interactive 3D WebGL Minecraft survival-themed portfolio by Neer Bhardwaj. Built with React, R3F, GSAP &amp; Zustand. Features a first-person voxel world, 6 interactive milestones (spawn, punching trees, cave mining, shelter building), procedural pixel textures, retro HUD, bedrock command console, and achievement cards.
